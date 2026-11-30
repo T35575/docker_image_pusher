@@ -1,5 +1,5 @@
 #golang
 #支持私库
-jellyfin/jellyfin:2026081705
+mongodb/mongodb-community-server:8.0-ubi9-slim
 #支持指定架构
 --platform=linux/amd64
