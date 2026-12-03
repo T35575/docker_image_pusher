@@ -1,11 +1,6 @@
 #golang
 #支持私库
-mysql:5.7.21
-emqx/emqx:4.2.14
-redis:6.2.5
-mongo:8.0
-rabbitmq:3.8.12-management
-apache/kafka:4.2.0
-nacos/nacos-server:v2.5.1
+mongo:4.4.30
+nginx:1.30.8
 #支持指定架构
 --platform=linux/amd64
