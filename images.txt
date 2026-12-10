@@ -1,6 +1,5 @@
 #golang
-#支持私库
-mongo:4.4.30
-nginx:1.30.8
+#支持私
+eclipse-temurin:8-jre
 #支持指定架构
 --platform=linux/amd64
