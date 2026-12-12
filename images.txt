@@ -1,5 +1,5 @@
 #golang
 #支持私
-eclipse-temurin:8-jre
+nginx:1.27-alpine
 #支持指定架构
 --platform=linux/amd64
